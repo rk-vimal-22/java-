@@ -2,7 +2,7 @@ import java.util.*;
 public class arrayfour{
     public static void main(String [] array){
        
-        int arr[] = new int[] {1,2,3,4,5,6};
+        int arr[] = new int[] {22,12,2007,6};
          int max=arr[0];
         int min=arr[0];
 
