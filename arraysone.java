@@ -6,12 +6,12 @@ public class arraysone{
         System.out.println("enter the number of elements:");
         n=sc.nextInt();
         int [] rk= new int[n];
-                                                                                   int add;
-                                                                                   System.out.println("enter the elements :");
-                                                                                   for(int i=0;i<n;i++){
-                                                                                       add = sc.nextInt();
-                                                                                      rk[i]=add;
-                                                                                   }
+     int add;
+    System.out.println("enter the elements :");
+     for(int i=0;i<n;i++){
+        add = sc.nextInt();
+        rk[i]=add;
+    }
     System.out.println("array elements are:");
     for(int i=0;i<rk.length;i++){
         System.out.println(rk[i]);
@@ -22,7 +22,7 @@ public class arraysone{
     for(int i=0;i<rk.length;i+=1){
         sum+=rk[i];
     }
-    System.out.println("the sum of the array elements is :"+sum);
+    System.out.println("the sum of the array elements is :"+sum)
     
     
     
