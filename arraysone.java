@@ -17,5 +17,15 @@ public class arraysone{
         System.out.println(rk[i]);
     }
         System.out.println(Arrays.toString(rk));
+    
+    int sum=0;
+    for(int i=0;i<rk.length;i+=1){
+        sum+=rk[i];
+    }
+    System.out.println("the sum of the array elements is :"+sum);
+    
+    
+    
+    
     }
 }
