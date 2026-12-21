@@ -11,7 +11,7 @@ public class arraystwo{
         }
         System.out.println( Arrays.toString(arr1));
 
-    if(Arrays.toString(arr) == Arrays.toString(arr1)){
+    if(Arrays.toString(arr).equals(Arrays.toString(arr1))){
         System.out.println("palindrome");
     }else{
         System.out.println("not a palindrome");
